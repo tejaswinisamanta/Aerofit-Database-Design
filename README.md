@@ -1,5 +1,5 @@
 # Design Document
-#Aerofit Database Design
+## Aerofit Database Design
 
 By Tejaswini Samanta
 
