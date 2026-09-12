@@ -3,7 +3,7 @@
 
 By Tejaswini Samanta
 
-Video overview: (Normally there would be a URL here, but not for this sample assignment!)
+Video overview: 
 
 ## Scope
 
@@ -112,3 +112,78 @@ In addition, a view named `revenue` is created to simplify queries related to th
 ## Limitations
 
 The current schema assumes individual purchases. Supporting scenarios such as family or corporate purchases would require introducing a many-to-many relationship between customers and purchases. The database represents a static snapshot of customer behavior and does not track changes to customer attributes, fitness levels, or weekly goals over time.
+
+
+
+# How to Run the Database
+
+This project uses SQLite. The following instructions explain how to open the project, create the database, and run the SQL files.
+
+### 1. Open the Project Directory
+
+Open your terminal and navigate to the project directory:
+
+```bash
+cd project
+```
+
+The directory should contain:
+```
+DESIGN.md
+diagram.png
+queries.sql
+schema.sql
+```
+
+### 2. Check SQLite Installation
+
+Check whether SQLite is installed:
+```
+sqlite3 --version
+```
+If SQLite is installed, the command will display its version.
+
+If you see:
+```
+bash: sqlite3: command not found
+```
+SQLite needs to be installed before continuing.
+
+### 3. Create and Open the Database
+
+Create a SQLite database named `project.db`:
+```
+sqlite3 project.db
+```
+This will open the SQLite command line interface:
+
+```
+sqlite>
+```
+The sqlite> prompt indicates that commands can now be entered directly into SQLite.
+
+### 4. Create the Database Structure
+
+Run the schema.sql file:
+```
+.read schema.sql
+```
+This executes the SQL statements in schema.sql and creates the tables and other database structures.
+
+### 5. Run the SQL Queries
+
+The queries for the project are stored in `queries.sql`.
+
+To execute the file:
+```
+.read queries.sql
+```
+This runs the SQL statements contained in the file.
+
+### 6. Exit SQLite
+
+When finished, exit the SQLite command line interface using:
+```
+.quit
+```
+You will return to the normal terminal.
